@@ -10,6 +10,7 @@ import com.intellij.openapi.project.DumbAware;
 
 public abstract class BaseMenuActionGroup extends DefaultActionGroup implements DumbAware
 {
+	@SuppressWarnings("PMD.InternalApiUsage")
 	@Override
 	public void update(@NotNull final AnActionEvent e)
 	{
